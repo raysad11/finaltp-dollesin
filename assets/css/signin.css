@@ -1,0 +1,83 @@
+/* Make page full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fdf6f9; /* soft pink pastel */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Login card */
+.form-signin {
+  width: 100%;
+  max-width: 360px;
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Header */
+.form-signin h1 {
+  font-size: 26px;
+  color: #8c6bb1; /* pastel lavender */
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Text fields */
+.form-signin .form-control {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #eac8ff; /* soft purple border */
+  background: #faf5ff; /* pastel lavender background */
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.form-signin .form-control:focus {
+  border-color: #d49bff;
+  box-shadow: 0 0 0 3px rgba(212,155,255,0.25);
+  outline: none;
+  background: #ffffff;
+}
+
+/* Checkbox */
+.form-signin .checkbox {
+  font-weight: 500;
+  color: #a875c8;
+}
+
+/* Login button */
+.form-signin button {
+  width: 100%;
+  background: #ffb3c6; /* soft pastel pink */
+  border: none;
+  padding: 12px;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover button */
+.form-signin button:hover {
+  background: #ff8fb7;
+  transform: translateY(-2px);
+}
+
+/* Smaller footer text */
+.form-signin .small-text {
+  margin-top: 15px;
+  color: #b389d4;
+  font-size: 14px;
+}
